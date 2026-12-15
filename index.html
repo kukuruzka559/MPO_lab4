@@ -6,73 +6,9 @@
     <title>БГУ ФСК — Твой путь к успеху</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <link href="style.css" rel="stylesheet">
     <style>
-        body { background: #0f2a13; color: #f8fafc; font-family: 'Inter', sans-serif; overflow-x: hidden; }
-        .glass { background: rgb(59 30 30 / 0.7); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,0.1); }
-        .gradient-text { background: linear-gradient(90deg, #f83838, #f8ca81); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-        .card-hover:hover { transform: translateY(-10px); transition: all 0.3s ease; box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04); }
-        .chart-bar { transition: width 1.5s ease-in-out; }
-        /* Падающий снег на чистом CSS */
-        .snow-container {
-            position: fixed;
-            inset: 0;
-            pointer-events: none;
-            z-index: 50;
-            overflow: hidden;
-        }
-        .snow-layer {
-            position: absolute;
-            top: -100%;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background-image:
-                    radial-gradient(3px 3px at 10% 15%, rgba(255, 255, 255, 0.85) 50%, transparent 100%),
-                    radial-gradient(2px 2px at 25% 45%, rgba(255, 255, 255, 0.7) 50%, transparent 100%),
-                    radial-gradient(4px 4px at 40% 25%, rgba(255, 255, 255, 0.9) 50%, transparent 100%),
-                    radial-gradient(2px 2px at 55% 75%, rgba(255, 255, 255, 0.6) 50%, transparent 100%),
-                    radial-gradient(3px 3px at 70% 35%, rgba(255, 255, 255, 0.85) 50%, transparent 100%),
-                    radial-gradient(2px 2px at 85% 65%, rgba(255, 255, 255, 0.75) 50%, transparent 100%),
-                    radial-gradient(3px 3px at 95% 20%, rgba(255, 255, 255, 0.8) 50%, transparent 100%);
-            background-size: 350px 350px;
-            animation: snowFall 10s linear infinite;
-        }
-        .snow-layer.layer-2 {
-            background-size: 500px 500px;
-            opacity: 0.6;
-            animation-duration: 16s;
-            animation-delay: -5s;
-        }
-        @keyframes snowFall {
-            0% { transform: translateY(0); }
-            100% { transform: translateY(50%); }
-        }
 
-        /* Гирлянда сверху на чистом CSS */
-        .garland {
-            display: flex;
-            justify-content: space-around;
-            position: fixed;
-            top: -6px;
-            left: 0;
-            width: 100%;
-            z-index: 40;
-            pointer-events: none;
-        }
-        .garland span {
-            width: 14px;
-            height: 20px;
-            border-radius: 50%;
-            animation: blink 1.6s infinite alternate;
-        }
-        .garland span:nth-child(4n+1) { background: #ef4444; box-shadow: 0 0 15px #ef4444; animation-delay: 0s; }
-        .garland span:nth-child(4n+2) { background: #fbbf24; box-shadow: 0 0 15px #fbbf24; animation-delay: 0.4s; }
-        .garland span:nth-child(4n+3) { background: #10b981; box-shadow: 0 0 15px #10b981; animation-delay: 0.8s; }
-        .garland span:nth-child(4n+4) { background: #38bdf8; box-shadow: 0 0 15px #38bdf8; animation-delay: 1.2s; }
-        @keyframes blink {
-            0% { opacity: 0.35; transform: scale(0.9); }
-            100% { opacity: 1; transform: scale(1.15); }
-        }
     </style>
 </head>
 <body>
